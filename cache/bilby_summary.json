@@ -1,0 +1,32 @@
+{
+  "repo_owner": "bilby-dev",
+  "repo_name": "bilby",
+  "generated": "2026-12-25T14:50:20+00:00",
+  "age_recent_commit": 90,
+  "age_recent_issue_pr": 90,
+  "n_authors": 105,
+  "n_recent_authors": 10,
+  "new_authors": [
+    "Ali B.B",
+    "Chen-Yang Su",
+    "Luca Cirfeta",
+    "Metha Prathaban",
+    "Milan Wils",
+    "Raghuram Devarakonda"
+  ],
+  "new_author_logins": {
+    "Ali B.B": "alibb007",
+    "Chen-Yang Su": "chenyangsu",
+    "Luca Cirfeta": "lucacirfeta",
+    "Metha Prathaban": "mrosep",
+    "Milan Wils": "milanwils",
+    "Raghuram Devarakonda": "draghuram"
+  },
+  "issues_recent_open": 13,
+  "issues_recent_close": 11,
+  "prs_recent_open": 45,
+  "prs_recent_close": 32,
+  "cite_all": 1319,
+  "cite_year": 449,
+  "cite_month": 43
+}
